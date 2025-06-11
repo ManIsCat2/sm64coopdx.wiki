@@ -20,7 +20,7 @@ Then type:
 ```
 pkg remove libglvnd
 pkg install git wget make python getconf zip \
-apksigner clang binutils libglvnd-dev aapt which
+apksigner clang binutils libglvnd-dev aapt libandroid-execinfo which
 ```
 
 ## Copy baserom for sound address extraction
