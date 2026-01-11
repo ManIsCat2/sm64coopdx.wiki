@@ -27,8 +27,8 @@ apksigner clang binutils libglvnd-dev aapt libandroid-execinfo which
 
 It's time to compile the game. First clone the repo by running the following command:
 ```sh
-git clone --recursive \
-https://github.com/ManIsCat2/sm64coopdx.git
+git clone https://github.com/ManIsCat2/sm64coopdx.git
+cd sm64coopdx
 ```
 
 Then, compile the project by running these command:
