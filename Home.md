@@ -1,4 +1,4 @@
-![sm64coopdx Logo](https://github.com/coop-deluxe/sm64coopdx/assets/44549182/d3e91446-e7c3-4da4-8370-b4b4231c035c)
+![custom_coopdx_logo rgba32](https://github.com/user-attachments/assets/179f8b66-9394-41b0-bd1f-5ccfe8c536f2)
 
 
 # Welcome to the sm64coopdx wiki!
