@@ -20,7 +20,7 @@ Then type:
 ```
 pkg remove libglvnd
 pkg install git wget make python getconf zip \
-apksigner clang binutils libglvnd-dev aapt libandroid-execinfo which
+apksigner clang binutils libglvnd-dev aapt libandroid-execinfo which x11-repo sdl2
 ```
 
 ## Compilation
